@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(4 4)" fill="#9deaea" stroke="#9deaea" stroke-width="7"><circle cx="64" cy="64" r="22"/><rect x="14" y="14" width="20" height="20" rx="6"/><rect x="94" y="14" width="20" height="20" rx="6"/><rect x="14" y="94" width="20" height="20" rx="6"/><rect x="94" y="94" width="20" height="20" rx="6"/></g>
+<path d="M50 56H24V26M78 56H104V26M50 72H24V102M78 72H104V102" fill="none" stroke="#1a1714" stroke-width="12"/><path d="M50 56H24V26M78 56H104V26M50 72H24V102M78 72H104V102" fill="none" stroke="#fbf8f0" stroke-width="5"/>
+<g fill="#fbf8f0" stroke="#1a1714" stroke-width="7"><circle cx="64" cy="64" r="22"/><rect x="14" y="14" width="20" height="20" rx="6"/><rect x="94" y="14" width="20" height="20" rx="6"/><rect x="14" y="94" width="20" height="20" rx="6"/><rect x="94" y="94" width="20" height="20" rx="6"/></g>
+<g fill="none" stroke="#1a1714" stroke-width="4"><circle cx="54" cy="60" r="6" fill="#fbf8f0"/><path d="M54 76l5 5 5-5 5 5 5-5"/></g>
+<circle cx="54" cy="60" r="2" fill="#1a1714"/><circle cx="74" cy="60" r="4" fill="#1a1714"/>
+</svg>

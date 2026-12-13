@@ -5,3 +5,10 @@ __pycache__/
 .pytest_cache/
 *.pyc
 result
+node_modules/
+.env
+.env.*
+!.env.example
+.afe/
+test-results/
+playwright-report/
