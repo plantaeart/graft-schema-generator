@@ -1,0 +1,7 @@
+.direnv/
+work/*
+!work/.gitkeep
+__pycache__/
+.pytest_cache/
+*.pyc
+result

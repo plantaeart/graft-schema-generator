@@ -1,0 +1,13 @@
+[project]
+name = "graft-schema-generator"
+version = "0.1.0"
+description = "Deterministic architecture-schema image generator with automated visual QA"
+requires-python = ">=3.11"
+dependencies = ["matplotlib==3.9.2", "Pillow==10.4.0"]
+
+[project.scripts]
+crepo-schema = "crepo_schema:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

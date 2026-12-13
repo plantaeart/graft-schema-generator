@@ -1,0 +1,4 @@
+interface:
+  display_name: Visual QA
+  short_description: Validate architecture diagram readability
+  brand_color: "#328B52"

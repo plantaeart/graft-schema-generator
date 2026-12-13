@@ -1,0 +1,4 @@
+interface:
+  display_name: Schema Generator
+  short_description: Generate deterministic architecture diagrams
+  brand_color: "#1769AA"
