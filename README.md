@@ -2,6 +2,10 @@
 
 A deterministic architecture-schema generator that turns a declarative JSON specification into opaque PNG and SVG files, then rejects unreadable layouts.
 
+## Use it in AFE
+
+Add this repository as a Graft in AFE (git URL). It brings capabilities only: skills a chat loads to generate, render and check architecture diagrams. It has no UI and asks for no key or sign-in.
+
 ## Toolchain
 
 - **Nix flake** pins Python, Matplotlib, Pillow, pytest, just, jq, Git, and Node.js.
@@ -26,9 +30,9 @@ just render
 
 Outputs:
 
-- `work/ihm-architecture.png`
-- `work/ihm-architecture.svg`
-- `work/ihm-architecture.quality.json`
+- `work/webshop.png`
+- `work/webshop.svg`
+- `work/webshop.quality.json`
 
 ## Determinism
 
@@ -40,7 +44,8 @@ Run `just hash` twice in the same pinned Nix environment to verify stable artifa
 
 - `.agents/skills/schema-generator`: generation workflow and schema contract.
 - `.agents/skills/visual-qa`: geometry and raster QA.
-- `.agents/skills/requirements-grilling`: structured design questioning inspired by Matt Pocock's MIT-licensed `grilling` workflow.
+- `.agents/skills/grilling`: structured design questioning, from Matt Pocock's MIT-licensed `grilling` skill.
+- `.agents/skills/writing-for-agents`: how to write skills and prompts agents follow.
 
 ## PixiJS decision
 

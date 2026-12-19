@@ -1,11 +1,11 @@
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
-example := "examples/ihm/schema.json"
-out := "work/ihm-architecture"
+example := "examples/webshop/schema.json"
+out := "work/webshop"
 
 bootstrap:
     mkdir -p work
-    cp src/crepo_schema.py work/render_schema.py
+    cp src/schema_generator.py work/render_schema.py
 
 render: bootstrap
     PYTHONPATH=src python work/render_schema.py render {{example}} --output {{out}}

@@ -1,0 +1,337 @@
+{
+  "canvas": {
+    "width": 1600,
+    "height": 1000
+  },
+  "title": "Online shop architecture",
+  "subtitle": "Example schema for graft-schema-generator",
+  "groups": [
+    {
+      "title": "CLIENTS",
+      "x": 40,
+      "y": 780,
+      "w": 1520,
+      "h": 180,
+      "stroke": "#64748b",
+      "fill": "#f8fafc"
+    },
+    {
+      "title": "SERVICES",
+      "x": 40,
+      "y": 380,
+      "w": 1520,
+      "h": 340,
+      "stroke": "#64748b",
+      "fill": "#f8fafc"
+    },
+    {
+      "title": "DATA",
+      "x": 40,
+      "y": 60,
+      "w": 1520,
+      "h": 240,
+      "stroke": "#64748b",
+      "fill": "#f8fafc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "web",
+      "title": "Web app",
+      "x": 300,
+      "y": 810,
+      "w": 320,
+      "h": 100,
+      "lines": [
+        "Browser single-page app"
+      ],
+      "stroke": "#2563eb",
+      "fill": "#eff6ff"
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile app",
+      "x": 980,
+      "y": 810,
+      "w": 320,
+      "h": 100,
+      "lines": [
+        "iOS and Android"
+      ],
+      "stroke": "#2563eb",
+      "fill": "#eff6ff"
+    },
+    {
+      "id": "gateway",
+      "title": "API gateway",
+      "x": 620,
+      "y": 560,
+      "w": 360,
+      "h": 90,
+      "lines": [
+        "Routing, authentication"
+      ],
+      "stroke": "#d97706",
+      "fill": "#fffbeb"
+    },
+    {
+      "id": "orders",
+      "title": "Orders",
+      "x": 140,
+      "y": 420,
+      "w": 320,
+      "h": 90,
+      "lines": [
+        "Cart, checkout, history"
+      ],
+      "stroke": "#16a34a",
+      "fill": "#f0fdf4"
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "x": 640,
+      "y": 420,
+      "w": 320,
+      "h": 90,
+      "lines": [
+        "Charges and refunds"
+      ],
+      "stroke": "#16a34a",
+      "fill": "#f0fdf4"
+    },
+    {
+      "id": "catalog",
+      "title": "Catalog",
+      "x": 1140,
+      "y": 420,
+      "w": 320,
+      "h": 90,
+      "lines": [
+        "Products and search"
+      ],
+      "stroke": "#16a34a",
+      "fill": "#f0fdf4"
+    },
+    {
+      "id": "db",
+      "title": "PostgreSQL",
+      "x": 300,
+      "y": 100,
+      "w": 320,
+      "h": 100,
+      "lines": [
+        "Orders and payments"
+      ],
+      "stroke": "#2563eb",
+      "fill": "#eff6ff"
+    },
+    {
+      "id": "cache",
+      "title": "Cache",
+      "x": 980,
+      "y": 100,
+      "w": 320,
+      "h": 100,
+      "lines": [
+        "Product pages"
+      ],
+      "stroke": "#2563eb",
+      "fill": "#eff6ff"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "from": "web",
+      "to": "gateway",
+      "points": [
+        [
+          460,
+          810
+        ],
+        [
+          460,
+          605
+        ],
+        [
+          620,
+          605
+        ]
+      ],
+      "label": "HTTPS",
+      "label_pos": [
+        460,
+        730
+      ]
+    },
+    {
+      "id": "e2",
+      "from": "mobile",
+      "to": "gateway",
+      "points": [
+        [
+          1140,
+          810
+        ],
+        [
+          1140,
+          605
+        ],
+        [
+          980,
+          605
+        ]
+      ],
+      "label": "HTTPS",
+      "label_pos": [
+        1140,
+        730
+      ]
+    },
+    {
+      "id": "e3",
+      "from": "gateway",
+      "to": "orders",
+      "points": [
+        [
+          720,
+          560
+        ],
+        [
+          720,
+          535
+        ],
+        [
+          300,
+          535
+        ],
+        [
+          300,
+          510
+        ]
+      ],
+      "label": "orders API",
+      "label_pos": [
+        510,
+        535
+      ]
+    },
+    {
+      "id": "e4",
+      "from": "gateway",
+      "to": "payments",
+      "points": [
+        [
+          800,
+          560
+        ],
+        [
+          800,
+          510
+        ]
+      ],
+      "label": "payments API",
+      "label_pos": [
+        800,
+        535
+      ]
+    },
+    {
+      "id": "e5",
+      "from": "gateway",
+      "to": "catalog",
+      "points": [
+        [
+          880,
+          560
+        ],
+        [
+          880,
+          535
+        ],
+        [
+          1300,
+          535
+        ],
+        [
+          1300,
+          510
+        ]
+      ],
+      "label": "catalog API",
+      "label_pos": [
+        1090,
+        535
+      ]
+    },
+    {
+      "id": "e6",
+      "from": "orders",
+      "to": "db",
+      "points": [
+        [
+          360,
+          420
+        ],
+        [
+          360,
+          200
+        ]
+      ],
+      "label": "SQL",
+      "label_pos": [
+        360,
+        310
+      ]
+    },
+    {
+      "id": "e7",
+      "from": "payments",
+      "to": "db",
+      "points": [
+        [
+          700,
+          420
+        ],
+        [
+          700,
+          330
+        ],
+        [
+          520,
+          330
+        ],
+        [
+          520,
+          200
+        ]
+      ],
+      "label": "SQL",
+      "label_pos": [
+        610,
+        330
+      ]
+    },
+    {
+      "id": "e8",
+      "from": "catalog",
+      "to": "cache",
+      "points": [
+        [
+          1220,
+          420
+        ],
+        [
+          1220,
+          200
+        ]
+      ],
+      "label": "reads",
+      "label_pos": [
+        1220,
+        310
+      ]
+    }
+  ]
+}

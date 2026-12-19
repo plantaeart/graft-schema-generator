@@ -12,3 +12,5 @@ node_modules/
 .afe/
 test-results/
 playwright-report/
+dist/
+.claude/

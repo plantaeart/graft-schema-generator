@@ -1,6 +1,6 @@
 # Schema format
 
-Renderer and validator: `src/crepo_schema.py`. Example: `examples/ihm/schema.json`.
+Renderer and validator: `src/schema_generator.py`. Example: `examples/webshop/schema.json`.
 
 ## Coordinates
 
